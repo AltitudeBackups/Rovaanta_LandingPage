@@ -28,7 +28,7 @@ export const COMPANY = {
   },
   regional: {
     title: 'North America office',
-    lines: ['Rovaanta Inc.', '228 Park Avenue South, Suite 4B', 'New York, NY 10003, USA'],
+    lines: ['Rovaanta Inc.', '11740 Innovation Ridge Avenue, Suite 240', 'Los Angeles, CA 90025, United States'],
     phone: '+1 (646) 555 0192',
   },
   reg: 'Registered in England and Wales, company no. 14820377',

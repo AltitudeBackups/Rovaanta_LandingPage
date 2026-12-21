@@ -290,7 +290,7 @@ const MILESTONES = [
   { when: 'March 2023', title: 'Rovaanta is founded', body: 'Ananya and Lukas start the company in London with a pre-seed round.', color: '#FF0038' },
   { when: 'November 2023', title: 'First pilot goes live', body: 'A UK insurer runs 12,000 claim documents through Rovaanta in three months.', color: '#FF5C00' },
   { when: 'June 2024', title: 'Version 1 launches', body: 'Document registry, categories and processing records open to all customers.', color: '#41ab5d' },
-  { when: 'February 2025', title: 'New York office opens', body: 'We open our North America office to support banking and legal customers.', color: '#0000FF' },
+  { when: 'February 2025', title: 'Los Angeles office opens', body: 'We open our North America office to support banking and legal customers.', color: '#0000FF' },
   { when: 'January 2026', title: 'Verification workflows', body: 'Field level review, approvals and full audit trails ship in version 2.', color: '#FF0038' },
   { when: 'Later in 2026', title: 'AI acceleration layer', body: 'On our roadmap: automatic reading and classification of documents.', color: '#FF5C00' },
 ]

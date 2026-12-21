@@ -1932,7 +1932,7 @@ function Contact() {
               <iframe
                 src={i === 0
                   ? 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1839.2444099062404!2d-0.10618272459296128!3d51.522477209603046!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761b51b1929611%3A0xd7e7312cef6a17f9!2sFloor%203%2C%20Kings%20of%20Clerkenwell%2C%2041%20Clerkenwell%20Rd%2C%20London%20EC1M%204RS%2C%20UK!5e1!3m2!1sen!2slk!4v1795587264649!5m2!1sen!2slk'
-                  : 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2239.7758029235138!2d-73.99116432537902!3d40.73767163604598!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a189d93c29%3A0x4abf0f9400d79818!2s228%20Park%20Ave%20S%20%234b%2C%20New%20York%2C%20NY%2010003%2C%20USA!5e1!3m2!1sen!2slk!4v1795587347528!5m2!1sen!2slk'}
+                  : 'https://www.google.com/maps?q=11740%20Innovation%20Ridge%20Avenue%2C%20Suite%20240%2C%20Los%20Angeles%2C%20CA%2090025%2C%20United%20States&output=embed'}
                 title={`Map showing the ${i === 0 ? 'UK' : 'US'} office`}
                 className="h-40 w-full border-0"
                 allowFullScreen
